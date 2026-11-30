@@ -1,0 +1,166 @@
+{
+  "slug": "12_DeepSeek娘_Q版冬装__冬装小肥鱼2",
+  "display_name": "DeepSeek娘（Q版冬装·冬装小肥鱼2）",
+  "model": "MiniMax-H3-Image-BF16",
+  "updated_at": "2026-11-28 09:16:34",
+  "source_primary_ref": "ai-chan-sheets/参考原图/12_DeepSeek娘_Q版冬装/冬装小肥鱼2.png",
+  "styles": {
+    "anime_2d": {
+      "category": "anime",
+      "label": "动漫 2D",
+      "overview": "anime_2d/sheet_overview.jpg",
+      "contact_sheet": "anime_2d/all_assets_sheet.jpg",
+      "assets": {
+        "01_turnaround": [
+          "anime_2d/01_turnaround/A01_三视图_正面.png",
+          "anime_2d/01_turnaround/A02_三视图_左侧.png",
+          "anime_2d/01_turnaround/A03_三视图_背面.png"
+        ],
+        "02_expressions": [
+          "anime_2d/02_expressions/B01_表情_自然微笑.png",
+          "anime_2d/02_expressions/B02_表情_平静.png",
+          "anime_2d/02_expressions/B03_表情_惊讶.png",
+          "anime_2d/02_expressions/B04_表情_害羞.png",
+          "anime_2d/02_expressions/B05_表情_鼓腮.png",
+          "anime_2d/02_expressions/B06_表情_闭眼轻笑.png",
+          "anime_2d/02_expressions/B07_表情_认真.png",
+          "anime_2d/02_expressions/B08_表情_委屈.png"
+        ],
+        "03_outfits": [
+          "anime_2d/03_outfits/C01_服装_鲸鱼连帽外套.png",
+          "anime_2d/03_outfits/C02_服装_条纹围巾.png",
+          "anime_2d/03_outfits/C03_服装_内搭短裙.png",
+          "anime_2d/03_outfits/C04_服装_短靴.png"
+        ],
+        "04_details": [
+          "anime_2d/04_details/D01_道具_鲸鱼尾.png",
+          "anime_2d/04_details/D02_道具_鲸鱼帽喷水与尾鳍.png",
+          "anime_2d/04_details/D03_道具_帽侧小鲸鱼挂饰.png",
+          "anime_2d/04_details/D04_道具_围巾小鲸鱼图案.png",
+          "anime_2d/04_details/D05_道具_大衣贴花.png",
+          "anime_2d/04_details/D06_道具_毛绒袖口.png",
+          "anime_2d/04_details/D07_道具_毛绒下摆.png"
+        ]
+      },
+      "total_images": 22
+    },
+    "anime_3d": {
+      "category": "anime",
+      "label": "动漫 3D 建模",
+      "overview": "anime_3d/sheet_overview.jpg",
+      "contact_sheet": "anime_3d/all_assets_sheet.jpg",
+      "assets": {
+        "01_turnaround": [
+          "anime_3d/01_turnaround/A01_三视图_正面.png",
+          "anime_3d/01_turnaround/A02_三视图_左侧.png",
+          "anime_3d/01_turnaround/A03_三视图_背面.png"
+        ],
+        "02_expressions": [
+          "anime_3d/02_expressions/B01_表情_自然微笑.png",
+          "anime_3d/02_expressions/B02_表情_平静.png",
+          "anime_3d/02_expressions/B03_表情_惊讶.png",
+          "anime_3d/02_expressions/B04_表情_害羞.png",
+          "anime_3d/02_expressions/B05_表情_鼓腮.png",
+          "anime_3d/02_expressions/B06_表情_闭眼轻笑.png",
+          "anime_3d/02_expressions/B07_表情_认真.png",
+          "anime_3d/02_expressions/B08_表情_委屈.png"
+        ],
+        "03_outfits": [
+          "anime_3d/03_outfits/C01_服装_鲸鱼连帽外套.png",
+          "anime_3d/03_outfits/C02_服装_条纹围巾.png",
+          "anime_3d/03_outfits/C03_服装_内搭短裙.png",
+          "anime_3d/03_outfits/C04_服装_短靴.png"
+        ],
+        "04_details": [
+          "anime_3d/04_details/D01_道具_鲸鱼尾.png",
+          "anime_3d/04_details/D02_道具_鲸鱼帽喷水与尾鳍.png",
+          "anime_3d/04_details/D03_道具_帽侧小鲸鱼挂饰.png",
+          "anime_3d/04_details/D04_道具_围巾小鲸鱼图案.png",
+          "anime_3d/04_details/D05_道具_大衣贴花.png",
+          "anime_3d/04_details/D06_道具_毛绒袖口.png",
+          "anime_3d/04_details/D07_道具_毛绒下摆.png"
+        ]
+      },
+      "total_images": 22
+    },
+    "anime_q": {
+      "category": "anime",
+      "label": "动漫 Q 版",
+      "overview": "anime_q/sheet_overview.jpg",
+      "contact_sheet": "anime_q/all_assets_sheet.jpg",
+      "assets": {
+        "01_turnaround": [
+          "anime_q/01_turnaround/A01_三视图_正面.png",
+          "anime_q/01_turnaround/A02_三视图_左侧.png",
+          "anime_q/01_turnaround/A03_三视图_背面.png"
+        ],
+        "02_expressions": [
+          "anime_q/02_expressions/B01_表情_自然微笑.png",
+          "anime_q/02_expressions/B02_表情_平静.png",
+          "anime_q/02_expressions/B03_表情_惊讶.png",
+          "anime_q/02_expressions/B04_表情_害羞.png",
+          "anime_q/02_expressions/B05_表情_鼓腮.png",
+          "anime_q/02_expressions/B06_表情_闭眼轻笑.png",
+          "anime_q/02_expressions/B07_表情_认真.png",
+          "anime_q/02_expressions/B08_表情_委屈.png"
+        ],
+        "03_outfits": [
+          "anime_q/03_outfits/C01_服装_鲸鱼连帽外套.png",
+          "anime_q/03_outfits/C02_服装_条纹围巾.png",
+          "anime_q/03_outfits/C03_服装_内搭短裙.png",
+          "anime_q/03_outfits/C04_服装_短靴.png"
+        ],
+        "04_details": [
+          "anime_q/04_details/D01_道具_鲸鱼尾.png",
+          "anime_q/04_details/D02_道具_鲸鱼帽喷水与尾鳍.png",
+          "anime_q/04_details/D03_道具_帽侧小鲸鱼挂饰.png",
+          "anime_q/04_details/D04_道具_围巾小鲸鱼图案.png",
+          "anime_q/04_details/D05_道具_大衣贴花.png",
+          "anime_q/04_details/D06_道具_毛绒袖口.png",
+          "anime_q/04_details/D07_道具_毛绒下摆.png"
+        ]
+      },
+      "total_images": 22
+    },
+    "real_2d": {
+      "category": "real",
+      "label": "真人 2D 棚拍定妆",
+      "overview": "real_2d/sheet_overview.jpg",
+      "contact_sheet": "real_2d/all_assets_sheet.jpg",
+      "assets": {
+        "01_turnaround": [
+          "real_2d/01_turnaround/A01_三视图_正面.png",
+          "real_2d/01_turnaround/A02_三视图_左侧.png",
+          "real_2d/01_turnaround/A03_三视图_背面.png"
+        ],
+        "02_expressions": [
+          "real_2d/02_expressions/B01_表情_自然微笑.png",
+          "real_2d/02_expressions/B02_表情_平静.png",
+          "real_2d/02_expressions/B03_表情_惊讶.png",
+          "real_2d/02_expressions/B04_表情_害羞.png",
+          "real_2d/02_expressions/B05_表情_鼓腮.png",
+          "real_2d/02_expressions/B06_表情_闭眼轻笑.png",
+          "real_2d/02_expressions/B07_表情_认真.png",
+          "real_2d/02_expressions/B08_表情_委屈.png"
+        ],
+        "03_outfits": [
+          "real_2d/03_outfits/C01_服装_鲸鱼连帽外套.png",
+          "real_2d/03_outfits/C02_服装_条纹围巾.png",
+          "real_2d/03_outfits/C03_服装_内搭短裙.png",
+          "real_2d/03_outfits/C04_服装_短靴.png"
+        ],
+        "04_details": [
+          "real_2d/04_details/D01_道具_鲸鱼尾.png",
+          "real_2d/04_details/D02_道具_鲸鱼帽喷水与尾鳍.png",
+          "real_2d/04_details/D03_道具_帽侧小鲸鱼挂饰.png",
+          "real_2d/04_details/D04_道具_围巾小鲸鱼图案.png",
+          "real_2d/04_details/D05_道具_大衣贴花.png",
+          "real_2d/04_details/D06_道具_毛绒袖口.png",
+          "real_2d/04_details/D07_道具_毛绒下摆.png"
+        ]
+      },
+      "total_images": 22
+    }
+  },
+  "meshes": {}
+}
