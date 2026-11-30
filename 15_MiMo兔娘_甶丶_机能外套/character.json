@@ -1,0 +1,166 @@
+{
+  "slug": "15_MiMo兔娘_甶丶_机能外套",
+  "display_name": "MiMo 兔娘（@甶丶 · 机能外套）",
+  "model": "MiniMax-H3-Image-BF16",
+  "updated_at": "2026-11-28 09:17:34",
+  "source_primary_ref": "ai-chan-sheets/参考原图/15_MiMo兔娘_甶丶_机能外套/来源原图.png",
+  "styles": {
+    "anime_2d": {
+      "category": "anime",
+      "label": "动漫 2D",
+      "overview": "anime_2d/sheet_overview.jpg",
+      "contact_sheet": "anime_2d/all_assets_sheet.jpg",
+      "assets": {
+        "01_turnaround": [
+          "anime_2d/01_turnaround/A01_三视图_正面.png",
+          "anime_2d/01_turnaround/A02_三视图_左侧.png",
+          "anime_2d/01_turnaround/A03_三视图_背面.png"
+        ],
+        "02_expressions": [
+          "anime_2d/02_expressions/B01_表情_自然微笑.png",
+          "anime_2d/02_expressions/B02_表情_平静.png",
+          "anime_2d/02_expressions/B03_表情_惊讶.png",
+          "anime_2d/02_expressions/B04_表情_害羞.png",
+          "anime_2d/02_expressions/B05_表情_鼓腮.png",
+          "anime_2d/02_expressions/B06_表情_闭眼轻笑.png",
+          "anime_2d/02_expressions/B07_表情_认真.png",
+          "anime_2d/02_expressions/B08_表情_委屈.png"
+        ],
+        "03_outfits": [
+          "anime_2d/03_outfits/C01_服装_橙白机能外套.png",
+          "anime_2d/03_outfits/C02_服装_白色连帽衫.png",
+          "anime_2d/03_outfits/C03_服装_黑白百褶裙.png",
+          "anime_2d/03_outfits/C04_服装_左右异色长袜.png"
+        ],
+        "04_details": [
+          "anime_2d/04_details/D01_道具_机械兔耳头箍.png",
+          "anime_2d/04_details/D02_道具_橙色叉形发夹.png",
+          "anime_2d/04_details/D03_道具_橙黑双马尾发带.png",
+          "anime_2d/04_details/D04_道具_白兔玩偶.png",
+          "anime_2d/04_details/D05_道具_橙白高帮运动鞋.png",
+          "anime_2d/04_details/D06_道具_机能绑带与扣具.png",
+          "anime_2d/04_details/D07_道具_米字瞳眼部细节.png"
+        ]
+      },
+      "total_images": 22
+    },
+    "anime_3d": {
+      "category": "anime",
+      "label": "动漫 3D 建模",
+      "overview": "anime_3d/sheet_overview.jpg",
+      "contact_sheet": "anime_3d/all_assets_sheet.jpg",
+      "assets": {
+        "01_turnaround": [
+          "anime_3d/01_turnaround/A01_三视图_正面.png",
+          "anime_3d/01_turnaround/A02_三视图_左侧.png",
+          "anime_3d/01_turnaround/A03_三视图_背面.png"
+        ],
+        "02_expressions": [
+          "anime_3d/02_expressions/B01_表情_自然微笑.png",
+          "anime_3d/02_expressions/B02_表情_平静.png",
+          "anime_3d/02_expressions/B03_表情_惊讶.png",
+          "anime_3d/02_expressions/B04_表情_害羞.png",
+          "anime_3d/02_expressions/B05_表情_鼓腮.png",
+          "anime_3d/02_expressions/B06_表情_闭眼轻笑.png",
+          "anime_3d/02_expressions/B07_表情_认真.png",
+          "anime_3d/02_expressions/B08_表情_委屈.png"
+        ],
+        "03_outfits": [
+          "anime_3d/03_outfits/C01_服装_橙白机能外套.png",
+          "anime_3d/03_outfits/C02_服装_白色连帽衫.png",
+          "anime_3d/03_outfits/C03_服装_黑白百褶裙.png",
+          "anime_3d/03_outfits/C04_服装_左右异色长袜.png"
+        ],
+        "04_details": [
+          "anime_3d/04_details/D01_道具_机械兔耳头箍.png",
+          "anime_3d/04_details/D02_道具_橙色叉形发夹.png",
+          "anime_3d/04_details/D03_道具_橙黑双马尾发带.png",
+          "anime_3d/04_details/D04_道具_白兔玩偶.png",
+          "anime_3d/04_details/D05_道具_橙白高帮运动鞋.png",
+          "anime_3d/04_details/D06_道具_机能绑带与扣具.png",
+          "anime_3d/04_details/D07_道具_米字瞳眼部细节.png"
+        ]
+      },
+      "total_images": 22
+    },
+    "anime_q": {
+      "category": "anime",
+      "label": "动漫 Q 版",
+      "overview": "anime_q/sheet_overview.jpg",
+      "contact_sheet": "anime_q/all_assets_sheet.jpg",
+      "assets": {
+        "01_turnaround": [
+          "anime_q/01_turnaround/A01_三视图_正面.png",
+          "anime_q/01_turnaround/A02_三视图_左侧.png",
+          "anime_q/01_turnaround/A03_三视图_背面.png"
+        ],
+        "02_expressions": [
+          "anime_q/02_expressions/B01_表情_自然微笑.png",
+          "anime_q/02_expressions/B02_表情_平静.png",
+          "anime_q/02_expressions/B03_表情_惊讶.png",
+          "anime_q/02_expressions/B04_表情_害羞.png",
+          "anime_q/02_expressions/B05_表情_鼓腮.png",
+          "anime_q/02_expressions/B06_表情_闭眼轻笑.png",
+          "anime_q/02_expressions/B07_表情_认真.png",
+          "anime_q/02_expressions/B08_表情_委屈.png"
+        ],
+        "03_outfits": [
+          "anime_q/03_outfits/C01_服装_橙白机能外套.png",
+          "anime_q/03_outfits/C02_服装_白色连帽衫.png",
+          "anime_q/03_outfits/C03_服装_黑白百褶裙.png",
+          "anime_q/03_outfits/C04_服装_左右异色长袜.png"
+        ],
+        "04_details": [
+          "anime_q/04_details/D01_道具_机械兔耳头箍.png",
+          "anime_q/04_details/D02_道具_橙色叉形发夹.png",
+          "anime_q/04_details/D03_道具_橙黑双马尾发带.png",
+          "anime_q/04_details/D04_道具_白兔玩偶.png",
+          "anime_q/04_details/D05_道具_橙白高帮运动鞋.png",
+          "anime_q/04_details/D06_道具_机能绑带与扣具.png",
+          "anime_q/04_details/D07_道具_米字瞳眼部细节.png"
+        ]
+      },
+      "total_images": 22
+    },
+    "real_2d": {
+      "category": "real",
+      "label": "真人 2D 棚拍定妆",
+      "overview": "real_2d/sheet_overview.jpg",
+      "contact_sheet": "real_2d/all_assets_sheet.jpg",
+      "assets": {
+        "01_turnaround": [
+          "real_2d/01_turnaround/A01_三视图_正面.png",
+          "real_2d/01_turnaround/A02_三视图_左侧.png",
+          "real_2d/01_turnaround/A03_三视图_背面.png"
+        ],
+        "02_expressions": [
+          "real_2d/02_expressions/B01_表情_自然微笑.png",
+          "real_2d/02_expressions/B02_表情_平静.png",
+          "real_2d/02_expressions/B03_表情_惊讶.png",
+          "real_2d/02_expressions/B04_表情_害羞.png",
+          "real_2d/02_expressions/B05_表情_鼓腮.png",
+          "real_2d/02_expressions/B06_表情_闭眼轻笑.png",
+          "real_2d/02_expressions/B07_表情_认真.png",
+          "real_2d/02_expressions/B08_表情_委屈.png"
+        ],
+        "03_outfits": [
+          "real_2d/03_outfits/C01_服装_橙白机能外套.png",
+          "real_2d/03_outfits/C02_服装_白色连帽衫.png",
+          "real_2d/03_outfits/C03_服装_黑白百褶裙.png",
+          "real_2d/03_outfits/C04_服装_左右异色长袜.png"
+        ],
+        "04_details": [
+          "real_2d/04_details/D01_道具_机械兔耳头箍.png",
+          "real_2d/04_details/D02_道具_橙色叉形发夹.png",
+          "real_2d/04_details/D03_道具_橙黑双马尾发带.png",
+          "real_2d/04_details/D04_道具_白兔玩偶.png",
+          "real_2d/04_details/D05_道具_橙白高帮运动鞋.png",
+          "real_2d/04_details/D06_道具_机能绑带与扣具.png",
+          "real_2d/04_details/D07_道具_米字瞳眼部细节.png"
+        ]
+      },
+      "total_images": 22
+    }
+  },
+  "meshes": {}
+}
