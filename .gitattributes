@@ -1,0 +1,12 @@
+# 统一换行符
+* text=auto eol=lf
+
+# 图片资源不做换行符转换
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+
+# 避免资产图干扰仓库语言统计
+*.png linguist-documentation
+*.jpg linguist-documentation

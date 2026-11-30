@@ -1,0 +1,24 @@
+Copyright (c) 2026 CC19990113 (multi-style character asset library & generation scripts)
+Based on character specifications and prompts from lmy414/ai-chan-sheets (CC BY-NC-SA 4.0):
+  https://github.com/lmy414/ai-chan-sheets
+
+Original character designs & illustrations belong to their respective creators:
+  - ZipZipPipe (https://space.bilibili.com/4168597) — Characters 01–11, 18
+  - @甶丶 — Characters 15, 17
+  - @Immyxxr — Character 16
+  - Bilibili 识知不失智 (uploader attribution) — Character 19
+  - Unattributed / unknown original authors — Characters 12, 13, 14
+See 版权与授权.md for per-character attribution and takedown policy.
+
+This repository's generated multi-style character sheets, JSON manifests, documentation,
+and generation scripts are licensed under the Creative Commons
+Attribution-NonCommercial-ShareAlike 4.0 International License (CC BY-NC-SA 4.0).
+
+You are free to share and adapt the material under the following terms:
+  - Attribution — You must give appropriate credit to the original character creators,
+    lmy414/ai-chan-sheets, and this repository.
+  - NonCommercial — You may not use the material for commercial purposes.
+  - ShareAlike — If you remix, transform, or build upon the material, you must distribute
+    your contributions under the same license as the original.
+
+Full license text: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode

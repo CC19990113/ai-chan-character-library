@@ -1,0 +1,7 @@
+.DS_Store
+**/.DS_Store
+.raw_*.png
+**/.raw_*.png
+__pycache__/
+*.py[cod]
+*.copying

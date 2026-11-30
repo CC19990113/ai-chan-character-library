@@ -1,0 +1,257 @@
+{
+  "updated_at": "2026-11-28 09:18:56",
+  "generator": "MiniMax-H3-Image (BF16)",
+  "style_schema": {
+    "anime": [
+      "anime_2d",
+      "anime_3d",
+      "anime_q"
+    ],
+    "real": [
+      "real_2d"
+    ]
+  },
+  "total_characters": 20,
+  "characters": [
+    {
+      "slug": "01_智谱GLM娘_阔耳狐娘",
+      "display_name": "01_智谱GLM娘_阔耳狐娘",
+      "manifest": "01_智谱GLM娘_阔耳狐娘/character.json",
+      "styles_ready": {
+        "anime_2d": 22,
+        "anime_3d": 22,
+        "anime_q": 22,
+        "real_2d": 22
+      },
+      "meshes_ready": []
+    },
+    {
+      "slug": "02_GPT娘_白龙娘",
+      "display_name": "GPT娘（白龙娘·成年）",
+      "manifest": "02_GPT娘_白龙娘/character.json",
+      "styles_ready": {
+        "anime_2d": 22,
+        "anime_3d": 22,
+        "anime_q": 22,
+        "real_2d": 22
+      },
+      "meshes_ready": []
+    },
+    {
+      "slug": "03_DeepSeek娘_鲸鱼娘",
+      "display_name": "DeepSeek娘（鲸鱼娘）",
+      "manifest": "03_DeepSeek娘_鲸鱼娘/character.json",
+      "styles_ready": {
+        "anime_2d": 22,
+        "anime_3d": 22,
+        "anime_q": 22,
+        "real_2d": 22
+      },
+      "meshes_ready": []
+    },
+    {
+      "slug": "04_文心一言娘",
+      "display_name": "文心一言娘（百度文心一言 / ERNIE）",
+      "manifest": "04_文心一言娘/character.json",
+      "styles_ready": {
+        "anime_2d": 22,
+        "anime_3d": 22,
+        "anime_q": 22,
+        "real_2d": 22
+      },
+      "meshes_ready": []
+    },
+    {
+      "slug": "05_通义千问娘_Qwen",
+      "display_name": "通义千问娘 Qwen",
+      "manifest": "05_通义千问娘_Qwen/character.json",
+      "styles_ready": {
+        "anime_2d": 22,
+        "anime_3d": 22,
+        "anime_q": 22,
+        "real_2d": 22
+      },
+      "meshes_ready": []
+    },
+    {
+      "slug": "06_Kimi娘_Moonshot",
+      "display_name": "Kimi娘（Moonshot）",
+      "manifest": "06_Kimi娘_Moonshot/character.json",
+      "styles_ready": {
+        "anime_2d": 22,
+        "anime_3d": 22,
+        "anime_q": 22,
+        "real_2d": 22
+      },
+      "meshes_ready": []
+    },
+    {
+      "slug": "07_豆包Seed娘",
+      "display_name": "豆包 Seed 娘（字节跳动 Seed / 豆包）",
+      "manifest": "07_豆包Seed娘/character.json",
+      "styles_ready": {
+        "anime_2d": 22,
+        "anime_3d": 22,
+        "anime_q": 22,
+        "real_2d": 22
+      },
+      "meshes_ready": []
+    },
+    {
+      "slug": "08_MiniMax娘_海螺AI",
+      "display_name": "MiniMax娘（海螺 AI / 记者）",
+      "manifest": "08_MiniMax娘_海螺AI/character.json",
+      "styles_ready": {
+        "anime_2d": 22,
+        "anime_3d": 22,
+        "anime_q": 22,
+        "real_2d": 22
+      },
+      "meshes_ready": []
+    },
+    {
+      "slug": "09_Grok娘_xAI",
+      "display_name": "Grok娘（xAI）",
+      "manifest": "09_Grok娘_xAI/character.json",
+      "styles_ready": {
+        "anime_2d": 22,
+        "anime_3d": 22,
+        "anime_q": 22,
+        "real_2d": 22
+      },
+      "meshes_ready": []
+    },
+    {
+      "slug": "10_Gemini娘",
+      "display_name": "Gemini娘（谷歌 / 四角星猫耳，用户称「哈基米娘」）",
+      "manifest": "10_Gemini娘/character.json",
+      "styles_ready": {
+        "anime_2d": 22,
+        "anime_3d": 22,
+        "anime_q": 22,
+        "real_2d": 22
+      },
+      "meshes_ready": []
+    },
+    {
+      "slug": "11_Claude娘_Anthropic",
+      "display_name": "Claude娘（Anthropic / 橘发与菊花纹）",
+      "manifest": "11_Claude娘_Anthropic/character.json",
+      "styles_ready": {
+        "anime_2d": 22,
+        "anime_3d": 22,
+        "anime_q": 22,
+        "real_2d": 22
+      },
+      "meshes_ready": []
+    },
+    {
+      "slug": "12_DeepSeek娘_Q版冬装__冬装小肥鱼",
+      "display_name": "DeepSeek娘（Q版冬装·冬装小肥鱼）",
+      "manifest": "12_DeepSeek娘_Q版冬装__冬装小肥鱼/character.json",
+      "styles_ready": {
+        "anime_2d": 22,
+        "anime_3d": 22,
+        "anime_q": 22,
+        "real_2d": 22
+      },
+      "meshes_ready": []
+    },
+    {
+      "slug": "12_DeepSeek娘_Q版冬装__冬装小肥鱼2",
+      "display_name": "DeepSeek娘（Q版冬装·冬装小肥鱼2）",
+      "manifest": "12_DeepSeek娘_Q版冬装__冬装小肥鱼2/character.json",
+      "styles_ready": {
+        "anime_2d": 22,
+        "anime_3d": 22,
+        "anime_q": 22,
+        "real_2d": 22
+      },
+      "meshes_ready": []
+    },
+    {
+      "slug": "13_GPT娘_Q版白紫龙娘",
+      "display_name": "GPT娘（Q版白紫龙娘）",
+      "manifest": "13_GPT娘_Q版白紫龙娘/character.json",
+      "styles_ready": {
+        "anime_2d": 22,
+        "anime_3d": 22,
+        "anime_q": 22,
+        "real_2d": 22
+      },
+      "meshes_ready": []
+    },
+    {
+      "slug": "14_DeepSeek娘_Claude工牌工作服",
+      "display_name": "DeepSeek娘（Claude 工牌工作服）",
+      "manifest": "14_DeepSeek娘_Claude工牌工作服/character.json",
+      "styles_ready": {
+        "anime_2d": 22,
+        "anime_3d": 22,
+        "anime_q": 22,
+        "real_2d": 22
+      },
+      "meshes_ready": []
+    },
+    {
+      "slug": "15_MiMo兔娘_甶丶_机能外套",
+      "display_name": "MiMo 兔娘（@甶丶 · 机能外套）",
+      "manifest": "15_MiMo兔娘_甶丶_机能外套/character.json",
+      "styles_ready": {
+        "anime_2d": 22,
+        "anime_3d": 22,
+        "anime_q": 22,
+        "real_2d": 22
+      },
+      "meshes_ready": []
+    },
+    {
+      "slug": "16_MiMo兔娘_Immyxxr_女仆装",
+      "display_name": "MiMo 兔娘（@Immyxxr · 女仆装）",
+      "manifest": "16_MiMo兔娘_Immyxxr_女仆装/character.json",
+      "styles_ready": {
+        "anime_2d": 22,
+        "anime_3d": 22,
+        "anime_q": 22,
+        "real_2d": 22
+      },
+      "meshes_ready": []
+    },
+    {
+      "slug": "17_LongCat娘_美团龙猫_现代外套",
+      "display_name": "LongCat 娘（美团龙猫 · 现代外套）",
+      "manifest": "17_LongCat娘_美团龙猫_现代外套/character.json",
+      "styles_ready": {
+        "anime_2d": 22,
+        "anime_3d": 22,
+        "anime_q": 22,
+        "real_2d": 22
+      },
+      "meshes_ready": []
+    },
+    {
+      "slug": "18_Mistral娘_法棍猫猫",
+      "display_name": "Mistral 娘（法棍猫猫）",
+      "manifest": "18_Mistral娘_法棍猫猫/character.json",
+      "styles_ready": {
+        "anime_2d": 22,
+        "anime_3d": 22,
+        "anime_q": 22,
+        "real_2d": 22
+      },
+      "meshes_ready": []
+    },
+    {
+      "slug": "19_Muse娘_Meta_AI",
+      "display_name": "Muse 娘（Meta AI）",
+      "manifest": "19_Muse娘_Meta_AI/character.json",
+      "styles_ready": {
+        "anime_2d": 22,
+        "anime_3d": 22,
+        "anime_q": 22,
+        "real_2d": 22
+      },
+      "meshes_ready": []
+    }
+  ]
+}
