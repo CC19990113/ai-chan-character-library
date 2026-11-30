@@ -1,0 +1,166 @@
+{
+  "slug": "09_Grok娘_xAI",
+  "display_name": "Grok娘（xAI）",
+  "model": "MiniMax-H3-Image-BF16",
+  "updated_at": "2026-11-28 09:15:14",
+  "source_primary_ref": "ai-chan-sheets/参考原图/09_Grok娘_xAI/原图_立绘_持X战斧.jpg",
+  "styles": {
+    "anime_2d": {
+      "category": "anime",
+      "label": "动漫 2D",
+      "overview": "anime_2d/sheet_overview.jpg",
+      "contact_sheet": "anime_2d/all_assets_sheet.jpg",
+      "assets": {
+        "01_turnaround": [
+          "anime_2d/01_turnaround/A01_三视图_正面.png",
+          "anime_2d/01_turnaround/A02_三视图_左侧.png",
+          "anime_2d/01_turnaround/A03_三视图_背面.png"
+        ],
+        "02_expressions": [
+          "anime_2d/02_expressions/B01_表情_自然微笑.png",
+          "anime_2d/02_expressions/B02_表情_平静.png",
+          "anime_2d/02_expressions/B03_表情_惊讶.png",
+          "anime_2d/02_expressions/B04_表情_害羞.png",
+          "anime_2d/02_expressions/B05_表情_鼓腮.png",
+          "anime_2d/02_expressions/B06_表情_闭眼轻笑.png",
+          "anime_2d/02_expressions/B07_表情_认真.png",
+          "anime_2d/02_expressions/B08_表情_委屈.png"
+        ],
+        "03_outfits": [
+          "anime_2d/03_outfits/C01_服装_黑色露肩礼服长裙.png",
+          "anime_2d/03_outfits/C02_服装_吸血鬼立领与颈饰.png",
+          "anime_2d/03_outfits/C03_服装_黑色束腰腰封.png",
+          "anime_2d/03_outfits/C04_服装_酒红内裙与黑灰百褶衬裙.png"
+        ],
+        "04_details": [
+          "anime_2d/04_details/D01_道具_X战斧.png",
+          "anime_2d/04_details/D02_道具_月牙尖冠头饰.png",
+          "anime_2d/04_details/D03_道具_双马尾发结与蝙蝠翼飘带.png",
+          "anime_2d/04_details/D04_道具_月相环针徽记.png",
+          "anime_2d/04_details/D05_道具_黑色亮面玛丽珍粗跟鞋.png",
+          "anime_2d/04_details/D06_道具_金色腰链与裙侧吊坠.png",
+          "anime_2d/04_details/D07_道具_单侧大腿腿环.png"
+        ]
+      },
+      "total_images": 22
+    },
+    "anime_3d": {
+      "category": "anime",
+      "label": "动漫 3D 建模",
+      "overview": "anime_3d/sheet_overview.jpg",
+      "contact_sheet": "anime_3d/all_assets_sheet.jpg",
+      "assets": {
+        "01_turnaround": [
+          "anime_3d/01_turnaround/A01_三视图_正面.png",
+          "anime_3d/01_turnaround/A02_三视图_左侧.png",
+          "anime_3d/01_turnaround/A03_三视图_背面.png"
+        ],
+        "02_expressions": [
+          "anime_3d/02_expressions/B01_表情_自然微笑.png",
+          "anime_3d/02_expressions/B02_表情_平静.png",
+          "anime_3d/02_expressions/B03_表情_惊讶.png",
+          "anime_3d/02_expressions/B04_表情_害羞.png",
+          "anime_3d/02_expressions/B05_表情_鼓腮.png",
+          "anime_3d/02_expressions/B06_表情_闭眼轻笑.png",
+          "anime_3d/02_expressions/B07_表情_认真.png",
+          "anime_3d/02_expressions/B08_表情_委屈.png"
+        ],
+        "03_outfits": [
+          "anime_3d/03_outfits/C01_服装_黑色露肩礼服长裙.png",
+          "anime_3d/03_outfits/C02_服装_吸血鬼立领与颈饰.png",
+          "anime_3d/03_outfits/C03_服装_黑色束腰腰封.png",
+          "anime_3d/03_outfits/C04_服装_酒红内裙与黑灰百褶衬裙.png"
+        ],
+        "04_details": [
+          "anime_3d/04_details/D01_道具_X战斧.png",
+          "anime_3d/04_details/D02_道具_月牙尖冠头饰.png",
+          "anime_3d/04_details/D03_道具_双马尾发结与蝙蝠翼飘带.png",
+          "anime_3d/04_details/D04_道具_月相环针徽记.png",
+          "anime_3d/04_details/D05_道具_黑色亮面玛丽珍粗跟鞋.png",
+          "anime_3d/04_details/D06_道具_金色腰链与裙侧吊坠.png",
+          "anime_3d/04_details/D07_道具_单侧大腿腿环.png"
+        ]
+      },
+      "total_images": 22
+    },
+    "anime_q": {
+      "category": "anime",
+      "label": "动漫 Q 版",
+      "overview": "anime_q/sheet_overview.jpg",
+      "contact_sheet": "anime_q/all_assets_sheet.jpg",
+      "assets": {
+        "01_turnaround": [
+          "anime_q/01_turnaround/A01_三视图_正面.png",
+          "anime_q/01_turnaround/A02_三视图_左侧.png",
+          "anime_q/01_turnaround/A03_三视图_背面.png"
+        ],
+        "02_expressions": [
+          "anime_q/02_expressions/B01_表情_自然微笑.png",
+          "anime_q/02_expressions/B02_表情_平静.png",
+          "anime_q/02_expressions/B03_表情_惊讶.png",
+          "anime_q/02_expressions/B04_表情_害羞.png",
+          "anime_q/02_expressions/B05_表情_鼓腮.png",
+          "anime_q/02_expressions/B06_表情_闭眼轻笑.png",
+          "anime_q/02_expressions/B07_表情_认真.png",
+          "anime_q/02_expressions/B08_表情_委屈.png"
+        ],
+        "03_outfits": [
+          "anime_q/03_outfits/C01_服装_黑色露肩礼服长裙.png",
+          "anime_q/03_outfits/C02_服装_吸血鬼立领与颈饰.png",
+          "anime_q/03_outfits/C03_服装_黑色束腰腰封.png",
+          "anime_q/03_outfits/C04_服装_酒红内裙与黑灰百褶衬裙.png"
+        ],
+        "04_details": [
+          "anime_q/04_details/D01_道具_X战斧.png",
+          "anime_q/04_details/D02_道具_月牙尖冠头饰.png",
+          "anime_q/04_details/D03_道具_双马尾发结与蝙蝠翼飘带.png",
+          "anime_q/04_details/D04_道具_月相环针徽记.png",
+          "anime_q/04_details/D05_道具_黑色亮面玛丽珍粗跟鞋.png",
+          "anime_q/04_details/D06_道具_金色腰链与裙侧吊坠.png",
+          "anime_q/04_details/D07_道具_单侧大腿腿环.png"
+        ]
+      },
+      "total_images": 22
+    },
+    "real_2d": {
+      "category": "real",
+      "label": "真人 2D 棚拍定妆",
+      "overview": "real_2d/sheet_overview.jpg",
+      "contact_sheet": "real_2d/all_assets_sheet.jpg",
+      "assets": {
+        "01_turnaround": [
+          "real_2d/01_turnaround/A01_三视图_正面.png",
+          "real_2d/01_turnaround/A02_三视图_左侧.png",
+          "real_2d/01_turnaround/A03_三视图_背面.png"
+        ],
+        "02_expressions": [
+          "real_2d/02_expressions/B01_表情_自然微笑.png",
+          "real_2d/02_expressions/B02_表情_平静.png",
+          "real_2d/02_expressions/B03_表情_惊讶.png",
+          "real_2d/02_expressions/B04_表情_害羞.png",
+          "real_2d/02_expressions/B05_表情_鼓腮.png",
+          "real_2d/02_expressions/B06_表情_闭眼轻笑.png",
+          "real_2d/02_expressions/B07_表情_认真.png",
+          "real_2d/02_expressions/B08_表情_委屈.png"
+        ],
+        "03_outfits": [
+          "real_2d/03_outfits/C01_服装_黑色露肩礼服长裙.png",
+          "real_2d/03_outfits/C02_服装_吸血鬼立领与颈饰.png",
+          "real_2d/03_outfits/C03_服装_黑色束腰腰封.png",
+          "real_2d/03_outfits/C04_服装_酒红内裙与黑灰百褶衬裙.png"
+        ],
+        "04_details": [
+          "real_2d/04_details/D01_道具_X战斧.png",
+          "real_2d/04_details/D02_道具_月牙尖冠头饰.png",
+          "real_2d/04_details/D03_道具_双马尾发结与蝙蝠翼飘带.png",
+          "real_2d/04_details/D04_道具_月相环针徽记.png",
+          "real_2d/04_details/D05_道具_黑色亮面玛丽珍粗跟鞋.png",
+          "real_2d/04_details/D06_道具_金色腰链与裙侧吊坠.png",
+          "real_2d/04_details/D07_道具_单侧大腿腿环.png"
+        ]
+      },
+      "total_images": 22
+    }
+  },
+  "meshes": {}
+}
